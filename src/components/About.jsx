@@ -1,12 +1,9 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { 
   MapPin, 
   GraduationCap, 
   Code2, 
-  Server, 
-  CheckCircle,
-  Briefcase
+  CheckCircle
 } from 'lucide-react';
 
 const About = () => {
@@ -23,13 +20,13 @@ const About = () => {
     {
       degree: "MERN Stack Development",
       institution: "KGiSL Micro College",
-      period: "June 2025 - Dec 2025",
+      period: "Jun 2025 – Nov 2025",
       type: "Certification"
     },
     {
       degree: "B.Sc Computer Science",
-      institution: "Sri Ramakrishna Mission Vidlaya College Of Arts And Science",
-      period: "2022 - 2025",
+      institution: "Sri Ramakrishna Mission Vidyalaya College of Arts and Science",
+      period: "Jun 2022 – May 2025",
       type: "Degree"
     }
   ];
