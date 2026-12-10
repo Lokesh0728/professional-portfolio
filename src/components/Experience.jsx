@@ -1,43 +1,29 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { Briefcase, Award, Calendar, ChevronRight } from 'lucide-react';
 
 const Experience = () => {
   const experiences = [
     {
-      role: "Fullstack Developer",
-      company: "Xorticantechlogic",
-      period: "May 2026 – Present",
+      role: "Full-Stack Developer",
+      company: "Xorticantechlogic Pvt Ltd",
+      period: "Nov 2025 – Dec 2026 (Present)",
       type: "Full-time",
       icon: <Briefcase size={20} />,
       color: "from-green-500 to-emerald-400",
       iconBg: "bg-green-500/20 text-green-400 border-green-500/30",
-      description: "Currently working as a Fullstack Developer, architecting end-to-end web applications, developing robust backend APIs, and building responsive, high-performance user interfaces.",
+      description: "Building scalable, responsive, and user-focused full-stack web applications, CRM platforms, and client projects using React.js, Next.js, Tailwind CSS, and REST APIs.",
       highlights: [
-        "Building scalable full-stack web applications and RESTful APIs",
-        "Developing responsive, dynamic user interfaces and optimizing performance",
-        "Collaborating on production client deliverables and end-to-end features"
-      ]
-    },
-    {
-      role: "MERN Stack Developer Intern ",
-      company: "Xplore Intellects Pvt Ltd",
-      period: "Jan 2026 – Apr 2026 (3 Months)",
-      type: "Internship",
-      icon: <Briefcase size={20} />,
-      color: "from-orange-500 to-red-500",
-      iconBg: "bg-orange-500/20 text-orange-400 border-orange-500/30",
-      description: "Worked on real-time client projects focusing on seamless frontend experiences and robust backend connectivity.",
-      highlights: [
-        "Developed responsive and animated UI components using Next.js & React",
-        "Collaborated with the team to build scalable web applications",
-        "Gained hands-on experience in API integration and Git workflows"
+        "Developed full-stack web applications, CRM platforms, and client projects with React.js, Next.js, Tailwind CSS, and REST APIs",
+        "Integrated REST APIs for dynamic data handling, CRUD operations, authentication, and frontend business workflows",
+        "Built reusable, scalable UI components for dashboards, forms, tables, and interactive management interfaces",
+        "Managed version control, code management, and collaborative development workflows using Git and GitHub",
+        "Led and coordinated development tasks by assigning work, reviewing deliverables, and tracking team progress"
       ]
     },
     {
       role: "MERN Stack Development Certification",
       company: "KGiSL Micro College",
-      period: "June 2025 – Dec 2025",
+      period: "Jun 2025 – Nov 2025",
       type: "Certification",
       icon: <Award size={20} />,
       color: "from-blue-500 to-cyan-400",
@@ -76,7 +62,7 @@ const Experience = () => {
             Professional <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-orange-400">Experience</span>
           </h3>
           <p className="text-xl text-gray-400 max-w-2xl font-light">
-            My career path, internships, and educational milestones that shaped my development expertise.
+            My career journey and educational milestones that shaped my full-stack development expertise.
           </p>
         </motion.div>
 
